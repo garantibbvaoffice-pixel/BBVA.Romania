@@ -23,16 +23,134 @@
             overflow-x: hidden;
         }
 
-        /* --- MOBILE OPTIMIZATION --- */
-        @media (max-width: 768px) {
-            header { padding: 10px 4% !important; height: 60px; }
-            .main-tabs, .top-nav, .sub-nav-desktop { display: none !important; }
-            .hero { height: 320px !important; }
-            .hero h1 { font-size: 24px !important; line-height: 1.2; }
-            .section { padding: 40px 6% !important; }
-            .card-container { gap: 15px; }
-            .footer-grid { flex-direction: column; text-align: center; }
-        }
+        /* ---------- FULL MOBILE RESPONSIVE FIX ---------- */
+
+@media (max-width: 768px){
+
+body{
+font-size:15px;
+}
+
+/* Header */
+header{
+padding:10px 4%;
+height:auto;
+flex-wrap:wrap;
+gap:10px;
+}
+
+.logo-container{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.logo-container img{
+height:26px;
+}
+
+/* Navigation */
+.main-tabs{
+display:flex !important;
+flex-wrap:wrap;
+gap:10px;
+margin-top:5px;
+}
+
+.sub-nav-desktop{
+display:flex !important;
+flex-wrap:wrap;
+gap:10px;
+padding:10px 4%;
+font-size:12px;
+}
+
+/* Hero section */
+
+.hero{
+height:260px;
+padding:20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:22px;
+line-height:1.3;
+max-width:95%;
+}
+
+/* Sections */
+
+.section{
+padding:40px 5%;
+}
+
+.section h2{
+font-size:24px;
+}
+
+.section p{
+font-size:15px;
+line-height:1.6;
+}
+
+/* Cards */
+
+.card-container{
+flex-direction:column;
+gap:15px;
+}
+
+.card{
+min-width:100%;
+width:100%;
+padding:22px;
+}
+
+.card h3{
+font-size:18px;
+}
+
+/* Feature Images */
+
+.feature-img{
+width:100%;
+max-width:100%;
+border-radius:14px;
+}
+
+/* Buttons */
+
+.btn-login,
+.btn-customer{
+font-size:13px;
+padding:8px 14px;
+}
+
+/* Footer */
+
+.footer-grid{
+flex-direction:column;
+gap:20px;
+text-align:center;
+}
+
+/* Modal */
+
+.modal-content{
+width:92%;
+padding:25px;
+}
+
+.modal-content input{
+padding:12px;
+font-size:15px;
+}
+
+.btn-full{
+padding:12px;
+}
+
+}
 
         /* Top Navigation Bar */
         .top-nav { background: #f8f8f8; padding: 6px 10%; display: flex; justify-content: flex-end; font-size: 11px; color: #666; border-bottom: 1px solid #eee; }
